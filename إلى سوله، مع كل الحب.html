@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>إلى سوله، مع كل الحب</title>
+<meta name="claude:search" content="صفحة رسالة شخصية لأم فيها اعتذار وشكر وكلمات حب بالعامية المصرية. تصميم ملوّن ومبهج بألوان الوردي والأصفر والنعناعي، وفي آخرها زر حضن تتطاير منه القلوب. تشبه بطاقة إهداء أو رسالة امتنان رقمية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --ink:#3b0f2e; --ink-soft:#6b3a5c;
+  --hero:#ffe0ea; --berry:#8e1b4b; --berry-ink:#fff4f8;
+  --sun:#ffd24a; --sun-ink:#3b0f2e;
+  --mint:#c6f0de; --mint-ink:#0f3b2c;
+  --rose:#ff7aa2; --paper:#fff8fb;
+  --display:"Aref Ruqaa","Amiri",serif;
+  --body:"Tajawal","Segoe UI",Tahoma,sans-serif;
+}
+:root[data-theme="dark"]{--ink:#ffe9f1;--ink-soft:#e7bfd1;--hero:#3a1230;--paper:#2a0d22;--sun:#e8b923;--mint:#1f4a3a;--mint-ink:#d6f7e8}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--ink:#ffe9f1;--ink-soft:#e7bfd1;--hero:#3a1230;--paper:#2a0d22;--sun:#e8b923;--mint:#1f4a3a;--mint-ink:#d6f7e8}
+}
+html{height:auto;scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:1.15rem;line-height:1.95;overflow-x:hidden}
+h1,h2{font-family:var(--display);font-weight:700;line-height:1.25;margin:0}
+p{margin:0 0 1rem}
+.wrap{max-width:38rem;margin:0 auto;padding:0 1.5rem}
+section{padding:4.5rem 0}
+
+/* hero */
+.hero{background:var(--hero);min-height:92vh;display:flex;align-items:center;text-align:center;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(6rem,30vw,13rem);color:var(--berry);line-height:1;letter-spacing:0}
+:root[data-theme="dark"] .hero h1{color:var(--rose)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero h1{color:var(--rose)}}
+.hero p.lead{font-size:1.35rem;max-width:26rem;margin:1rem auto 2rem;color:var(--ink-soft)}
+.btn{font:inherit;font-weight:700;border:0;border-radius:999px;padding:.85rem 2rem;cursor:pointer;background:var(--berry);color:var(--berry-ink);text-decoration:none;display:inline-block}
+.btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.petal{position:absolute;font-size:2.4rem;opacity:.9;pointer-events:none}
+.p1{top:8%;right:8%}.p2{top:18%;left:10%;font-size:3.2rem}.p3{bottom:12%;right:14%;font-size:3rem}.p4{bottom:20%;left:8%}
+@media (prefers-reduced-motion:no-preference){
+  .petal{animation:bob 5s ease-in-out infinite}.p2{animation-delay:-1.5s}.p3{animation-delay:-3s}.p4{animation-delay:-2s}
+  @keyframes bob{50%{transform:translateY(-14px) rotate(8deg)}}
+}
+
+/* apology */
+.sorry{background:var(--berry);color:var(--berry-ink)}
+.sorry h2{font-size:clamp(2.6rem,10vw,4rem);margin-bottom:1.5rem;color:var(--sun)}
+.sorry p{font-size:1.2rem}
+.sorry .vow{border-right:5px solid var(--sun);padding-right:1rem;margin-top:2rem;font-weight:500}
+
+/* thanks */
+.thanks{background:var(--sun);color:var(--sun-ink)}
+:root[data-theme="dark"] .thanks{color:#2a0d22}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .thanks{color:#2a0d22}}
+.thanks h2{font-size:clamp(2.6rem,10vw,4rem);margin-bottom:2rem}
+.thanks ul{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem}
+.thanks li{display:flex;gap:.9rem;align-items:flex-start;font-weight:500}
+.thanks li span{font-size:1.6rem;line-height:1.5;flex:none}
+
+/* love */
+.love{background:var(--mint);color:var(--mint-ink);text-align:center}
+.love h2{font-size:clamp(5rem,26vw,10rem);color:var(--berry);line-height:1.1}
+:root[data-theme="dark"] .love h2{color:var(--rose)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .love h2{color:var(--rose)}}
+.love p{font-size:1.3rem}
+.love .big{font-family:var(--display);font-size:1.7rem;font-weight:700;margin-top:1.5rem}
+
+/* hug */
+.hug{text-align:center}
+.hug h2{font-size:clamp(2.2rem,9vw,3.4rem);margin-bottom:.5rem}
+.hug .sub{color:var(--ink-soft);margin-bottom:2rem}
+.hug .btn{font-size:1.4rem;padding:1.1rem 2.8rem;background:var(--rose);color:#3b0f2e}
+.hug .btn:active{transform:scale(.96)}
+#reply{min-height:3rem;margin-top:1.5rem;font-family:var(--display);font-size:1.6rem;color:var(--berry)}
+:root[data-theme="dark"] #reply{color:var(--rose)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #reply{color:var(--rose)}}
+.sign{margin-top:3rem;font-family:var(--display);font-size:1.5rem;line-height:1.6}
+.heart{position:fixed;bottom:25%;z-index:20;pointer-events:none;animation:fly 2.2s ease-out forwards}
+@keyframes fly{to{transform:translate(var(--x),-70vh) rotate(var(--r));opacity:0}}
+
+/* red touches */
+:root{--red:#e11d48}
+.hero{background:radial-gradient(circle at 50% 38%,rgba(225,29,72,.28),transparent 62%),var(--hero)}
+.hero h1{text-shadow:0 6px 30px rgba(225,29,72,.45)}
+.hero p.name{font-family:var(--display);font-size:2rem;font-weight:700;color:var(--red);margin:0 0 .5rem}
+.beat{display:inline-block}
+.love h2{text-shadow:0 0 36px rgba(225,29,72,.55);color:var(--red)}
+.sorry .vow{border-right-color:#ff4d6d}
+.btn{box-shadow:0 8px 24px rgba(225,29,72,.35)}
+.hug .btn{background:var(--red);color:#fff}
+.rain{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+.drop{position:absolute;top:-3rem;animation:fall linear forwards;filter:drop-shadow(0 2px 6px rgba(225,29,72,.4))}
+@keyframes fall{to{transform:translate(var(--sw),112vh) rotate(var(--rt))}}
+@media (prefers-reduced-motion:no-preference){.beat{animation:beat 1.1s ease-in-out infinite}@keyframes beat{15%{transform:scale(1.3)}30%{transform:scale(1)}45%{transform:scale(1.2)}60%{transform:scale(1)}}}
+@media (prefers-reduced-motion:reduce){.rain{display:none}}
+@media (prefers-reduced-motion:reduce){.heart{animation-duration:.01s}}
+</style>
+</head>
+<body>
+<div class="rain" id="rain" aria-hidden="true"></div>
+
+<header class="hero">
+  <span class="petal p1" aria-hidden="true">🌸</span><span class="petal p2" aria-hidden="true">🌷</span>
+  <span class="petal p3" aria-hidden="true">🌼</span><span class="petal p4" aria-hidden="true">💐</span>
+  <div class="wrap">
+    <h1>سوله</h1>
+    <p class="name">ماما شيماء <span class="beat" aria-hidden="true">❤️</span></p>
+    <p class="lead">عندي كلام كتير نفسي أقوله لك، وعمري ما عرفت أقوله كويس. فكتبته لك هنا.</p>
+    <a class="btn" href="#sorry">اقرأي رسالتي</a>
+  </div>
+</header>
+
+<section class="sorry" id="sorry">
+  <div class="wrap">
+    <h2>حقك عليّا</h2>
+    <p>حقك عليّا على كل مرة زعّلتك فيها. على كل كلمة قلتها من غير ما أفكر، وكل مرة تعّبتك وأنا مش مركّز في قلبك.</p>
+    <p>وعلى هزاري الغشيم اللي كان بيتعدّى الحدود أوقات، وإنتي كنتي بتسكتي وتضحكي وتسامحي، كأن مفيش حاجة حصلت.</p>
+    <p>أنا عارف إن الحاجة اللي بتعدّيها بسهولة، قلبك بيشيلها. وعمري ما قصدت أوجعه.</p>
+    
+  </div>
+</section>
+
+<section class="thanks">
+  <div class="wrap">
+    <h2>شكرًا يا سوله</h2>
+    <ul>
+      <li><span aria-hidden="true">🤲</span>على دعواتك اللي بتسبقني في كل خطوة، حتى وأنا مش واخد بالي.</li>
+      <li><span aria-hidden="true">😅</span>على صبرك عليّا، وعلى إنك كنتي بتضحكي على هزاري بدل ما تزعلي منه.</li>
+      <li><span aria-hidden="true">🍲</span>على كل أكلة عملتيها بحب، وكل سهرة سهرتيها علشان أنام مرتاح.</li>
+      <li><span aria-hidden="true">🛡️</span>على إنك أول واحدة بتصدّقيني، وآخر واحدة بتسيبني.</li>
+      <li><span aria-hidden="true">🏠</span>على إنك خلّيتي البيت بيت، مش مجرد أربع حيطان.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="love">
+  <div class="wrap">
+    <h2>بحبك</h2>
+    <p>إنتي مش أمي وبس. إنتي الأمان وريحة البيت ودفا الدنيا كلها.</p>
+    <p>ولو كل الأبواب اتقفلت، باب قلبك عمره ما اتقفل في وشي.</p>
+    <p class="big">ربنا يخليكي ليّا، ويديكي الصحة والعمر والفرحة.</p>
+  </div>
+</section>
+
+<section class="hug">
+  <div class="wrap">
+    <h2>في حاجة أخيرة</h2>
+    <p class="sub">الكلام مهما كان حلو، مش هيبقى زي الحضن.</p>
+    <button class="btn" id="hugBtn" type="button">اضغطي هنا، ده حضن منّي 🤗</button>
+    <div id="reply" aria-live="polite"></div>
+    <p class="sign">إلى أحلى شيماء، إلى سوله بتاعتي،<br>من قلبي لقلبك،<br>اللي ربّيتيه وفضلتي جنبه دايمًا 💛</p>
+  </div>
+</section>
+
+<script>
+(function(){
+  var rain=document.getElementById('rain');
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var kinds=['❤️','❤️','❤️','♥️','💕','🌹','💖'];
+  setInterval(function(){
+    if(document.hidden)return;
+    var d=document.createElement('span'),t=7+Math.random()*6;
+    d.className='drop';d.textContent=kinds[Math.floor(Math.random()*kinds.length)];
+    d.style.right=Math.random()*100+'%';
+    d.style.fontSize=(1+Math.random()*1.6)+'rem';
+    d.style.animationDuration=t+'s';
+    d.style.setProperty('--sw',(Math.random()*120-60)+'px');
+    d.style.setProperty('--rt',(Math.random()*120-60)+'deg');
+    rain.appendChild(d);
+    setTimeout(function(){d.remove()},t*1000+200);
+  },450);
+})();
+(function(){
+  var btn=document.getElementById('hugBtn'),out=document.getElementById('reply');
+  var msgs=['حضن كبير ليكي يا أحلى سوله ❤️','بحبك أكتر مما تتخيلي 💛','إنتي أحلى حاجة في حياتي 🌷','ربنا يخليكي ليّا 🤲'];
+  var n=0,emo=['💖','💛','🌸','💕','🌷','🧡'];
+  btn.addEventListener('click',function(){
+    out.textContent=msgs[n++%msgs.length];
+    for(var i=0;i<18;i++){
+      var h=document.createElement('span');
+      h.className='heart';h.textContent=emo[i%emo.length];
+      h.style.right=(10+Math.random()*80)+'%';
+      h.style.fontSize=(1.4+Math.random()*1.8)+'rem';
+      h.style.setProperty('--x',(Math.random()*160-80)+'px');
+      h.style.setProperty('--r',(Math.random()*60-30)+'deg');
+      h.style.animationDelay=(Math.random()*.4)+'s';
+      document.body.appendChild(h);
+      (function(el){setTimeout(function(){el.remove()},2800)})(h);
+    }
+  });
+})();
+</script>
+</body>
+</html>
